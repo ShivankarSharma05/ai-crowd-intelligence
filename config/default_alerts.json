@@ -1,0 +1,133 @@
+{
+  "crowd.mp4": [
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Central Atrium",
+      "severity": "CRITICAL",
+      "sustained_frames": 20,
+      "cooldown_frames": 180,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "West Corridor",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "East Walkway",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "SURGE",
+      "zone_name": "*",
+      "severity": "WARNING",
+      "cooldown_frames": 100,
+      "enabled": true
+    },
+    {
+      "alert_type": "GATE_IMBALANCE",
+      "zone_name": "Concourse Gate",
+      "severity": "INFO",
+      "net_flow_thresh": 10,
+      "cooldown_frames": 300,
+      "enabled": true
+    },
+    {
+      "alert_type": "DWELL_TIME",
+      "zone_name": "Central Atrium",
+      "severity": "INFO",
+      "dwell_seconds": 12.0,
+      "cooldown_frames": 200,
+      "enabled": true
+    }
+  ],
+  "mot20_01.mp4": [
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Main Station Hall",
+      "severity": "CRITICAL",
+      "sustained_frames": 20,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Left Platform",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Right Platform",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "SURGE",
+      "zone_name": "*",
+      "severity": "WARNING",
+      "cooldown_frames": 100,
+      "enabled": true
+    },
+    {
+      "alert_type": "GATE_IMBALANCE",
+      "zone_name": "Station Entry Gate",
+      "severity": "INFO",
+      "net_flow_thresh": 12,
+      "cooldown_frames": 250,
+      "enabled": true
+    }
+  ],
+  "mot20_02.mp4": [
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Central Walkway",
+      "severity": "CRITICAL",
+      "sustained_frames": 20,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Left Lane",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "OVERCROWDING",
+      "zone_name": "Right Lane",
+      "severity": "WARNING",
+      "sustained_frames": 25,
+      "cooldown_frames": 150,
+      "enabled": true
+    },
+    {
+      "alert_type": "SURGE",
+      "zone_name": "*",
+      "severity": "WARNING",
+      "cooldown_frames": 100,
+      "enabled": true
+    },
+    {
+      "alert_type": "GATE_IMBALANCE",
+      "zone_name": "Flow Gate",
+      "severity": "INFO",
+      "net_flow_thresh": 15,
+      "cooldown_frames": 300,
+      "enabled": true
+    }
+  ]
+}

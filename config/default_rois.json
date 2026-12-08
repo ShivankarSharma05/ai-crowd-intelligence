@@ -1,0 +1,62 @@
+{
+  "crowd.mp4": [
+    {
+      "name": "West Corridor",
+      "polygon": [[30, 150], [500, 150], [300, 1050], [20, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    },
+    {
+      "name": "Central Atrium",
+      "polygon": [[520, 150], [1380, 150], [1480, 1050], [320, 1050]],
+      "low_threshold": 22,
+      "high_threshold": 38
+    },
+    {
+      "name": "East Walkway",
+      "polygon": [[1400, 150], [1890, 150], [1890, 1050], [1500, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    }
+  ],
+  "mot20_01.mp4": [
+    {
+      "name": "Ticket & Left Wing",
+      "polygon": [[30, 120], [520, 120], [240, 1050], [10, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    },
+    {
+      "name": "Main Station Concourse",
+      "polygon": [[530, 120], [1400, 120], [1680, 1050], [260, 1050]],
+      "low_threshold": 20,
+      "high_threshold": 35
+    },
+    {
+      "name": "East Info Plaza",
+      "polygon": [[1410, 120], [1890, 120], [1890, 1050], [1700, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    }
+  ],
+  "mot20_02.mp4": [
+    {
+      "name": "West Platform Wing",
+      "polygon": [[30, 120], [520, 120], [260, 1050], [10, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    },
+    {
+      "name": "Central Concourse",
+      "polygon": [[530, 120], [1380, 120], [1660, 1050], [280, 1050]],
+      "low_threshold": 20,
+      "high_threshold": 35
+    },
+    {
+      "name": "East Transit Area",
+      "polygon": [[1390, 120], [1890, 120], [1890, 1050], [1680, 1050]],
+      "low_threshold": 8,
+      "high_threshold": 16
+    }
+  ]
+}

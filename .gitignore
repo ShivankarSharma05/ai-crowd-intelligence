@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large media & outputs
+input/*.mp4
+input/*.avi
+input/*.mov
+input/*.mkv
+output/
+*.zip
+
+# Model weights (downloaded automatically by Ultralytics)
+*.pt
+*.onnx
+*.engine
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

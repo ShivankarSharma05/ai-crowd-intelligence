@@ -1,0 +1,29 @@
+{
+  "crowd.mp4": [
+    {
+      "name": "Concourse Midline",
+      "p1": [280, 680],
+      "p2": [1680, 680],
+      "in_label": "Southbound (Fwd)",
+      "out_label": "Northbound (Back)"
+    }
+  ],
+  "mot20_01.mp4": [
+    {
+      "name": "Station Hall Gate",
+      "p1": [260, 620],
+      "p2": [1680, 620],
+      "in_label": "Platform Bound",
+      "out_label": "Exit Bound"
+    }
+  ],
+  "mot20_02.mp4": [
+    {
+      "name": "Corridor Midline",
+      "p1": [260, 620],
+      "p2": [1680, 620],
+      "in_label": "Southbound",
+      "out_label": "Northbound"
+    }
+  ]
+}
